@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Pro Animated Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- AOS Library CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Custom Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@900&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="port.css">
+  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg animated-gradient navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">PORTFOLIO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" title="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse pt-2 pt-lg-0" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+        </ul>
+        <div class="d-flex align-items-center ms-lg-3">
+          <button id="themeToggle" class="btn btn-outline-light ms-2 px-2 border-0 rounded-pill" aria-label="Theme Switch"><i id="themeIcon" class="bi bi-brightness-high"></i></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Hero Section -->
+  <section class="animated-gradient text-center py-5">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3"> Hi, I'm  Jaisuvisane</h1>
+      <h3 class="mb-2">| Welcome To My Portfolio |</h3>
+      <p class="lead mb-4">MERN Stack Developer • Designer • Problem Solver</p>
+      <a href="myresume.pdf" download="resume.pdf" class="btn btn-light px-4 py-2 rounded-pill fw-bold shadow pulse">
+        <i class="bi bi-download"></i> Download CV
+      </a>
+      <div class="d-flex justify-content-center mt-4 gap-3">
+        <a class="social-icon" href="https://github.com/jaisuvisanej" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a class="social-icon" href="https://www.linkedin.com/in/jaisuvisane-j-75665b318?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="container reveal my-5 p-4 rounded shadow-lg about-bg" id="about">
+    <h2 class="mb-3 fw-bold border-bottom border-info section-title">About Me</h2>
+    <p>
+      Hello! Im a passionate MERN Stack Developer with a knack for animation and UI/UX design. My toolkit includes HTML, CSS, JavaScript, Bootstrap, and Tailwind CSS. I bring ideas to life through creative coding, responsive design, and engaging animations.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="container my-5 reveal p-4 rounded shadow-lg skills-bg" id="skills">
+  <h2 class="mb-3 fw-bold border-bottom border-success section-title">Skills</h2>
+  <div class="row g-3">
+    
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-pink-500 to-yellow-500 text-white px-3 py-4 rounded shadow-lg mb-2">HTML</div>
+    </div>
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-green-400 to-blue-500 text-white px-3 py-4 rounded shadow-lg mb-2">CSS</div>
+    </div>
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-purple-500 to-pink-500 text-white px-3 py-4 rounded shadow-lg mb-2">JavaScript</div>
+    </div>
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-blue-500 to-teal-500 text-white px-3 py-4 rounded shadow-lg mb-2">Bootstrap</div>
+    </div>
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-green-400 to-cyan-500 text-white px-3 py-4 rounded shadow-lg mb-2">Tailwind CSS</div>
+    </div>
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-red-500 to-orange-500 text-white px-3 py-4 rounded shadow-lg mb-2">MangoDB</div>
+    </div>
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-pink-500 to-yellow-500 text-white px-3 py-4 rounded shadow-lg mb-2">ExpressJS</div>
+    </div>
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-green-400 to-blue-500 text-white px-3 py-4 rounded shadow-lg mb-2">ReactJS</div>
+    </div>
+    <div class="col-6 col-md-3 text-center">
+      <div class="skill-box bg-gradient-to-r from-purple-500 to-pink-500 text-white px-3 py-4 rounded shadow-lg mb-2">NodeJS</div>
+    </div> 
+  </div>
+</section>
+
+
+  <!-- Projects Section -->
+  <section class="container my-5 reveal p-4 rounded shadow-lg projects-bg" id="projects">
+  <h2 class="mb-4 fw-bold border-bottom border-primary section-title">Projects</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card project-card bg-dark bg-opacity-75 text-white h-100 border-0 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Animated Portfolio</h5>
+          <p>A creative personal portfolio with heavy animations, interactive UI, fully responsive.</p>
+          <a href="#" class="btn btn-outline-light btn-sm">view</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card project-card bg-dark bg-opacity-75 text-white h-100 border-0 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Turf Booking Website</h5>
+          <p>Turf Booking page for a local turf using Bootstrap, JavaScript and Tailwind transitions.</p>
+          <a href="https://tubular-babka-df7e7f.netlify.app/" class="btn btn-outline-light btn-sm">view</a>
+        </div>
+      </div>
+    </div>
+    <!-- <div class="col-md-4">
+      <div class="card project-card bg-dark bg-opacity-75 text-white h-100 border-0 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Resturent Website</h5>
+          <p>Minimal yet animated page using only HTML/CSS.and fully responsive</p>
+          <a href="#" class="btn btn-outline-light btn-sm">view</a>
+        </div>
+      </div>
+    </div>
+  </div> -->
+</section>
+
+<!-- Certifications Section -->
+<section class="container my-5 p-4 rounded shadow-lg certifications-bg" id="certifications">
+  <h2 class="mb-4 fw-bold border-bottom border-warning section-title">Certifications</h2>
+  <!-- Collage grid -->
+  <div class="row g-3 justify-content-center" >
+    <!-- Example certificate (repeat for each certificate) -->
+    <div class="col-6 col-md-3 text-center">
+      <div class="cert-card position-relative shadow-sm rounded-3 overflow-hidden">
+        <img src="imgs/dwd.jpg" class="w-100 rounded collage-thumb cursor-pointer" alt="Certification" data-bs-toggle="modal" data-bs-target="#certModal1" />
+        <span class="cert-title">Web Designing</span>
+      </div>
+      <!-- Modal to enlarge certificate -->
+      <div class="modal fade" id="certModal1" tabindex="-1" aria-labelledby="certModal1Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content bg-dark">
+            <div class="modal-header border-0">
+              <h5 class="modal-title text-white" id="certModal1Label">Web Designing</h5>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-0">
+              <img src="imgs/dwd.jpg" class="w-100 rounded" alt="Frontend Pro Certificate Large" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+<!-- Add this under Certifications Section: -->
+<div class="row g-3 justify-content-center">
+  <!-- Repeat this block for each certificate -->
+  <div class="col-6 col-md-3 text-center">
+    <div class="cert-card position-relative shadow-sm rounded-3 overflow-hidden">
+      <img src="imgs/py.jpg" class="w-100 rounded collage-thumb cursor-pointer" alt="AWS Certification" data-bs-toggle="modal" data-bs-target="#certModalAWS" />
+      <span class="cert-title">Python</span>
+    </div>
+    <div class="modal fade" id="certModalAWS" tabindex="-1" aria-labelledby="certModalAWSLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark">
+          <div class="modal-header border-0">
+            <h5 class="modal-title text-white" id="certModalAWSLabel">Python</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body p-0">
+            <img src="imgs/py.jpg" class="w-100 rounded" alt="AWS Certificate Large" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- .. More certificates ... --> 
+  <div class="col-6 col-md-3 text-center">
+    <div class="cert-card position-relative shadow-sm rounded-3 overflow-hidden">
+      <img src="imgs/ai.jpg" class="w-100 rounded collage-thumb cursor-pointer" alt="Cloud Computing Certification" data-bs-toggle="modal" data-bs-target="#certModalCC" />
+      <span class="cert-title">AI Tools Workshop</span>
+    </div>
+    <div class="modal fade" id="certModalCC" tabindex="-1" aria-labelledby="certModalCCLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark">
+          <div class="modal-header border-0">
+            <h5 class="modal-title text-white" id="certModalCCLabel">AI Tools Workshop</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body p-0">
+            <img src="imgs/ai.jpg" class="w-100 rounded" alt="Cloud Computing Certificate Large" />
+          </div>
+        </div>
+      </div>
+    </div>
+</section>
+
+
+  <!-- Contact Section -->
+   
+<section id="contact" class="container my-5 p-4 rounded shadow-lg contact-section text-center">
+  <h2 class="mb-3 fw-bold border-bottom border-success section-title">
+    Get In Touch
+  </h2>
+
+  <p class="mb-4 text-white">
+    Let’s connect ! Click the button below to reach me 🎯
+  </p>
+
+  <!-- Get in touch button -->
+  <button id="revealBtn" class="btn contact-btn px-4 py-3 mb-3">
+    Get In Touch 🚀
+  </button>
+
+  <!-- Social links with responsive layout -->
+  <div id="socialLinks" class="social-links d-none">
+    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+      <a href="mailto:jaisuvisanej@gmail.com" class="btn social-btn email-btn  w-50 md-auto px-4 py-3" target="_blank" rel="noopener">
+        <i class="fab fa-google me-2"></i> Email
+      </a>
+      <a href="https://www.instagram.com/suvix._.71?igsh=MWFnbHFuYnJjOGR5ag==" class="btn social-btn insta-btn  w-50 md-auto px-4 py-3" target="_blank" rel="noopener">
+        <i class="fab fa-instagram me-2"></i> Instagram
+      </a>
+      <a href="https://wa.me/919791233200" class="btn social-btn whatsapp-btn  w-50 md-auto px-4 py-3" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp me-2"></i> WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+ 
+  <!-- Footer -->
+  <footer class="text-center py-4 animated-gradient">
+  <div class="container">
+    <span>
+      © 2025 jaisuvisane. All rights reserved.<br>
+      <i class="fa-solid fa-phone"></i>
+      <a href="tel:+919791233200" class="text-decoration-none text-light">9791233200</a>
+    </span>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Theme Switch Script -->
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+      if(document.body.classList.contains('dark-mode')) {
+        themeIcon.classList.remove('bi-brightness-high');
+        themeIcon.classList.add('bi-moon-stars-fill');
+        themeToggle.classList.add('btn-dark');
+      } else {
+        themeIcon.classList.remove('bi-moon-stars-fill');
+        themeIcon.classList.add('bi-brightness-high');
+        themeToggle.classList.remove('btn-dark');
+      }
+    });
+    // Section reveal animation
+    function revealOnScroll() {
+      const reveals = document.querySelectorAll('.reveal');
+      for (let i = 0; i < reveals.length; i++) {
+        const windowHeight = window.innerHeight;
+        const elementTop = reveals[i].getBoundingClientRect().top;
+        const elementVisible = 50;
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add('visible');
+        } else {
+          reveals[i].classList.remove('visible');
+        }
+      }
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+
+    document.addEventListener("DOMContentLoaded", () => {
+  const boxes = document.querySelectorAll(".skill-box");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, index) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add("show");
+        }, index * 200); // delay each by 200ms
+      }
+    });
+  }, { threshold: 0.2 });
+
+  boxes.forEach((box) => observer.observe(box));
+});
+
+// Social links reveal
+document.getElementById("revealBtn").addEventListener("click", () => {
+  const socials = document.getElementById("socialLinks");
+  socials.classList.remove("d-none");
+  setTimeout(() => socials.classList.add("show"), 50); // allows animation to trigger
+});
+
+// Project cards reveal on scroll
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".project-card");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        // Add the 'show' class with a staggered delay based on card index
+        const index = Array.from(cards).indexOf(entry.target);
+        setTimeout(() => {
+          entry.target.classList.add("show");
+        }, index * 250); // 250ms delay for each card
+        observer.unobserve(entry.target); // Stop observing once shown
+      }
+    });
+  }, { threshold: 0.2 });
+
+  cards.forEach((card) => observer.observe(card));
+});
+
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+ body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #2c5364);
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background 1s, color 1s;
+    }
+    .dark-mode {
+      background: linear-gradient(135deg, #232526, #414345);
+      color: #eee;
+    }
+    .animated-gradient {
+      background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+      background-size: 400% 400%;
+      animation: gradient 15s ease infinite;
+    }
+    @keyframes gradient {
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+    .social-icon {
+      transition: transform 0.3s;
+      font-size: 1.4rem;
+      padding: 0.5rem 0.7rem;
+      border-radius: 100%;
+      color: white !important;
+      background: rgba(44,83,100,0.5);
+      margin-right:0.5rem;
+    }
+    .social-icon:hover {
+      transform: translateY(-7px) scale(1.17);
+      box-shadow: 0 4px 20px #23a6d580;
+      background: #e73c7e;
+      color: #fff !important;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(60px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% {box-shadow: 0 0 0 0 rgba(46,255,169,0.5);}
+      70% {box-shadow: 0 0 0 15px rgba(46,255,169,0);}
+      100% {box-shadow: 0 0 0 0 rgba(46,255,169,0);}
+    }
+    /* Responsive adjustments */
+    @media (max-width: 600px) {
+      h1.display-4 {
+        font-size: 2.2rem;
+      }
+      .navbar-brand {
+        font-size: 1.3rem;
+      }
+      .section-title {
+        font-size: 1.3rem;
+      }
+      .card-title {
+        font-size:1rem;
+      }
+    }
+    @keyframes marquee {
+  0%   { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+.skill-box {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 3s ease, transform 3s ease;
+}
+
+.skill-box.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.contact-section {
+  background: linear-gradient(135deg, rgba(44,83,100,0.95), rgba(15,32,39,0.9));
+  color: #fff;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #00ffb3;
+}
+
+.contact-btn {
+  background: linear-gradient(135deg, #00ffb3, #00a3ff);
+  color: #fff;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,255,179,0.4);
+}
+
+/* Social buttons hidden by default and animated on reveal */
+.social-links {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.social-links.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.social-btn {
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Styles for each button */
+.email-btn {
+  background: #ff6b6b;
+  color: #fff;
+}
+.email-btn:hover {
+  background: #ff3b3b;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(157, 92, 166, 0.4);
+}
+
+.insta-btn {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  color: #fff;
+
+}
+.insta-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(157, 92, 166, 0.4);
+}
+.project-card {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.project-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.cert-card {
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background: linear-gradient(135deg, #e73c7e26, #23a6d526);
+  cursor: pointer;
+}
+.cert-card:hover {
+  transform: scale(1.06) rotate(-1.5deg);
+  box-shadow: 0 8px 30px #23a6d590;
+  z-index: 2;
+}
+.collage-thumb {
+  aspect-ratio: 4/3 !important;
+  object-fit: cover;
+  filter: grayscale(30%) brightness(1.1);
+  transition: filter 0.2s;
+}
+.cert-card:hover .collage-thumb {
+  filter: none;
+}
+.cert-title {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  padding: 0.25rem 0.5rem;
+  background: rgba(0, 0, 0, 0.60);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 0 0 12px 12px;
+  text-align: center;
+  pointer-events: none;
+}
+/* WhatsApp button style */
+.whatsapp-btn {
+  background-color: #25d366;   /* WhatsApp green */
+  color: white;
+  font-weight: bold;
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover animation */
+.whatsapp-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-3px); /* bounce/zoom effect */
+  box-shadow: 0 8px 16px rgba(37, 211, 102, 0.4);
+}
+
+/* Pulse animation */
+@keyframes whatsappPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1); }
+  100% { transform: scale(1); }
+}
+
+
+
